@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_primary">#2E7D5C</color>
+    <color name="brand_primary_dark">#1F5A45</color>
+    <color name="brand_accent">#45B97C</color>
+    <color name="brand_bg_start">#F2F6F3</color>
+    <color name="brand_bg_end">#E9F1EC</color>
+    <color name="brand_surface">#FFFFFFFF</color>
+    <color name="brand_surface_alt">#EEF4F0</color>
+    <color name="brand_container">#DFF1E7</color>
+    <color name="brand_tonal_bg">#CFE6DA</color>
+    <color name="brand_tonal_text">#1F5A45</color>
+    <color name="brand_outline">#D0DED5</color>
+    <color name="brand_text_primary">#13271E</color>
+    <color name="brand_text_secondary">#546A60</color>
+
+    <color name="probability_high">#2E7D32</color>
+    <color name="probability_medium">#F9A825</color>
+    <color name="probability_low">#C62828</color>
+</resources>

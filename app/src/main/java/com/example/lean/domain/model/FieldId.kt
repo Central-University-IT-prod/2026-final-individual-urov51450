@@ -1,0 +1,26 @@
+package com.example.lean.domain.model
+
+enum class FieldId {
+    FULL_NAME,
+    LAST_NAME,
+    FIRST_NAME,
+    MIDDLE_NAME,
+    PASSPORT_SERIES_NUMBER,
+    PASSPORT_ISSUER,
+    PASSPORT_DATE,
+    PASSPORT_DEPT_CODE,
+    INN,
+    ADDRESS,
+    SNILS,
+    EMAIL,
+    PHONE,
+    ORGANIZATION_NAME,
+    EMPLOYER_INN,
+    MONTHLY_INCOME,
+    DESIRED_AMOUNT,
+    TERM_MONTHS,
+    POSTAL_CODE,
+    PURCHASE_ADDRESS,
+    CAR_BRAND,
+    LEASING_OBJECT
+}

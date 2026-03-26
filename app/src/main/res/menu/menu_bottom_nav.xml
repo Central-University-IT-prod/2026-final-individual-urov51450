@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_applications"
+        android:icon="@drawable/ic_nav_applications"
+        android:title="@string/nav_applications" />
+    <item
+        android:id="@+id/nav_credits"
+        android:icon="@drawable/ic_nav_credits"
+        android:title="@string/nav_credits" />
+</menu>

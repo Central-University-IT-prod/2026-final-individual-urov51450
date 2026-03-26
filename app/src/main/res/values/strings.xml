@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">LoanHub</string>
+
+    <string name="nav_applications">Мои заявки</string>
+    <string name="nav_credits">Кредиты</string>
+
+    <string name="credits_title">Кредиты</string>
+    <string name="credits_subtitle">Выберите продукт и заполните заявку по этапам</string>
+    <string name="applications_title">Мои заявки</string>
+    <string name="applications_subtitle">Импорт, экспорт, фильтрация и просмотр заявок</string>
+    <string name="draft_found_title">Есть черновик</string>
+    <string name="draft_found_message">Продолжить заполнение или начать заново?</string>
+    <string name="draft_continue">Продолжить</string>
+    <string name="draft_new">Новая заявка</string>
+
+    <string name="status_all">Все статусы</string>
+    <string name="status_sent">Отправленные</string>
+    <string name="status_draft">Черновики</string>
+    <string name="status_favorite">Избранные</string>
+    <string name="status_sent_label">Отправлена</string>
+    <string name="status_draft_label">Черновик</string>
+    <string name="status_favorite_label">Избранная</string>
+
+    <string name="favorite">Избранное</string>
+    <string name="favorite_toggle">В избранное</string>
+    <string name="unfavorite_toggle">Снять из избранного</string>
+
+    <string name="template_title">Использовать шаблон</string>
+    <string name="template_message">Подставить данные из последней заявки этого типа?</string>
+    <string name="template_use">Использовать</string>
+    <string name="template_new">Новая</string>
+
+    <string name="preview_title">Предварительный просмотр</string>
+    <string name="compare_title">Сравнение с заявками этого типа</string>
+
+    <string name="loan_consumer">Потребительский кредит</string>
+    <string name="loan_mortgage">Ипотека</string>
+    <string name="loan_auto">Автокредит</string>
+    <string name="loan_credit_card">Кредитная карта</string>
+    <string name="loan_leasing">Лизинг</string>
+
+    <string name="credit_icon">Иконка кредита</string>
+    <string name="credit_start">Заполнить</string>
+    <string name="application_icon">Иконка заявки</string>
+    <string name="delete_application">Удалить заявку</string>
+
+    <string name="import_json">Импорт JSON</string>
+    <string name="import_csv">Импорт CSV</string>
+    <string name="export_json">Экспорт JSON</string>
+    <string name="export_csv">Экспорт CSV</string>
+    <string name="sort">Сортировка</string>
+    <string name="sort_short">Сорт.</string>
+    <string name="actions">Действия</string>
+    <string name="actions_short">Файлы</string>
+    <string name="apply">Применить</string>
+
+    <string name="filter_all">Все типы</string>
+    <string name="sort_newest">Сначала новые</string>
+    <string name="sort_oldest">Сначала старые</string>
+
+    <string name="empty_applications">Пока нет заявок</string>
+
+    <string name="step_of">Шаг %1$d из %2$d</string>
+    <string name="back">Назад</string>
+    <string name="next">Далее</string>
+    <string name="preview">Предпросмотр</string>
+    <string name="save">Сохранить</string>
+    <string name="edit">Редактировать</string>
+    <string name="saved">Заявка сохранена</string>
+
+    <string name="post_save_title">Заявка создана</string>
+    <string name="post_save_message">Что сделать дальше?</string>
+    <string name="post_save_edit">Редактировать</string>
+    <string name="post_save_main">В главное меню</string>
+
+    <string name="validation_failed">Проверьте обязательные поля</string>
+
+    <string name="import_success">Импортировано заявок: %1$d</string>
+    <string name="export_success">Экспортировано заявок: %1$d</string>
+    <string name="export_single">Экспорт заявки</string>
+    <string name="export_json_one">Экспорт JSON</string>
+    <string name="export_csv_one">Экспорт CSV</string>
+    <string name="export_single_success">Заявка экспортирована</string>
+
+    <string name="probability">Вероятность подтверждения</string>
+    <string name="compare_avg_income">Средний доход (RUB)</string>
+    <string name="compare_your_income">Ваш доход (RUB)</string>
+    <string name="compare_avg_amount">Средняя сумма (RUB)</string>
+    <string name="compare_your_amount">Ваша сумма (RUB)</string>
+
+    <string name="history_title">История</string>
+    <string name="history_subtitle">Версии и список правок по заявке</string>
+    <string name="history_diff">Изменения</string>
+    <string name="history_restore">Восстановить</string>
+    <string name="history_no_changes">Нет изменений</string>
+    <string name="history_diff_title">Изменения версии</string>
+    <string name="history_restore_title">Восстановить версию</string>
+    <string name="history_restore_message">Текущая версия будет заменена выбранной. Продолжить?</string>
+    <string name="history_restored">Версия восстановлена</string>
+    <string name="ok">Ок</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="field_full_name">ФИО</string>
+    <string name="field_last_name">Фамилия</string>
+    <string name="field_first_name">Имя</string>
+    <string name="field_middle_name">Отчество</string>
+    <string name="field_passport_series_number">Серия и номер паспорта</string>
+    <string name="field_passport_issuer">Кем выдан</string>
+    <string name="field_passport_date">Дата выдачи</string>
+    <string name="field_passport_dept_code">Код подразделения</string>
+    <string name="field_inn">ИНН</string>
+    <string name="field_address">Адрес постоянной регистрации</string>
+    <string name="field_snils">СНИЛС</string>
+    <string name="field_email">Email</string>
+    <string name="field_phone">Номер телефона</string>
+    <string name="field_org_name">Название организации</string>
+    <string name="field_employer_inn">ИНН работодателя</string>
+    <string name="field_monthly_income">Ежемесячный доход</string>
+    <string name="field_desired_amount">Желаемая сумма кредита</string>
+    <string name="field_term_months">Срок (мес.)</string>
+    <string name="field_postal_code">Почтовый индекс</string>
+    <string name="field_purchase_address">Адрес объекта покупки</string>
+    <string name="field_car_brand">Марка автомобиля</string>
+    <string name="field_leasing_object">Объект лизинга</string>
+</resources>
